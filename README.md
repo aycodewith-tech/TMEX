@@ -17,6 +17,20 @@ tui.py        Text UI design system   — shared by terminal.py
 ```
 
 ---
+## Installation
+
+```bash
+git clone https://github.com/aycodewith-tech/TMEX.git
+cd TMEX
+
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt   # or: pip install requests
+
+# Optional extras
+pip install aiohttp beautifulsoup4 playwright
+playwright install chromium
+```
 
 ## Quick start
 
@@ -37,14 +51,6 @@ export DEEPSEEK_API_KEY=sk-...
 ---
 
 ## What's new in this release
-
-### TMEX branding
-
-The app is now **TMEX** everywhere. Window titles, the terminal banner, the
-in-app header, the self-test banner, the OpenRouter `X-Title` attribution and
-the `--help` text all say TMEX. Configuration still lives in
-`~/.ai_agents_2027/` so existing keys, agents and settings carry over
-untouched — no migration needed.
 
 ### New: `bubbles.py` — the voice front-end
 
