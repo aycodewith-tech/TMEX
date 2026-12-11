@@ -267,7 +267,10 @@ pip install pyttsx3                               # voice output off-macOS
 ```
 
 ---
-
+## For Vosk Voice models 
+**download the file here and extract in the same folder**
+https://drive.google.com/file/d/1QIwVrxywfi3QAJLTFEwzQE_PJ6ihQsVJ/view?usp=drive_link
+----
 ## Troubleshooting
 
 **Voice input says "no STT installed"** — run `python3 bubbles.py --doctor`.
